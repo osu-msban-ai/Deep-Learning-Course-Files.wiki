@@ -1,7 +1,5 @@
 Welcome to the Deep-Learning-Course-Files wiki! Please use the sidebar on the right to navigate.
 
-Welcome to the Deep-Learning-Course-Files wiki!
-
 # Main Page
 The objective of this short course is to equip students with basic concepts and tools to work on real-world problems. This course is not designed to provide in-depth mathematical coverage of the concepts and neither is it a coding boot camp.
 In this course, we will use Tensorflow from Google as the basic deep learning framework upon which to build our models. In addition, we will use Keras, which is a higher level abstraction on top of Tensorflow. In practical situations, Keras might be a more efficient interface to use when building complex deep learning models. Except for the introductory session, all subsequent work will be done in Keras.
