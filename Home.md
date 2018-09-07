@@ -10,5 +10,5 @@ The prerequisites for this course will be:
 3. Pandas – the data management library on python
 4. Basic concepts of machine learning. Online resources are available to catch up on these, if necessary.
 
-The coding platform we will use is the Jupyter Notebook. For local use, the infrastructure will be a preset docker container containing all the necessary libraries. For models which will require GPU based computing, we will use Amazon's AWS cloud platform, especially the p2 GPU instance or similar local resources available from OSU
-This wiki provides a list of resources and 'how-tos' for the course
+The coding platform we will use is the Jupyter Notebook. For local use, the infrastructure will be a preset docker container containing all the necessary libraries. For models which will require GPU based computing, we will use Amazon's AWS cloud platform, especially the p2 GPU instance or similar local resources available from OSU.
+This wiki provides a list of resources and 'how-tos' for the course.
