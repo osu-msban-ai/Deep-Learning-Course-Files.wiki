@@ -28,9 +28,9 @@
 
     3.2 Other useful resources
 
-      3.2.1 Papers
-      3.2.2 Concepts
-      3.2.3 Popular Online Courses
-      3.2.4 Tutorials
-      3.2.5 Some useful Linux commands
+        3.2.1 Papers
+        3.2.2 Concepts
+        3.2.3 Popular Online Courses
+        3.2.4 Tutorials
+        3.2.5 Some useful Linux commands
 
