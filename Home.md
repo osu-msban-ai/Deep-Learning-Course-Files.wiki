@@ -1,6 +1,6 @@
 Welcome to the Deep-Learning-Course-Files wiki! Please use the sidebar on the right to navigate.
 
-# Main Page
+> # Main Page
 ***
 
 The objective of this short course is to equip students with basic concepts and tools to work on real-world problems. This course is not designed to provide in-depth mathematical coverage of the concepts and neither is it a coding boot camp.
