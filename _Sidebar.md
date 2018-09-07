@@ -11,6 +11,7 @@
     2.2 Setup AWS instances
 
 3 Resources
+
     3.1 Libraries and Frameworks used for the course
     3.2 Other useful resources
        
