@@ -1,6 +1,6 @@
 ### 1. Course Outline
 
-    1.1 Part 1 - Deep Neural Network
+**    1.1 Part 1 - Deep Neural Network**
 
     1.2 Part 2 - Convolutional Neural Network
 
