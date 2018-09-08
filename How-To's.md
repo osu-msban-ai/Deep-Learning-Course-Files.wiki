@@ -1,4 +1,4 @@
-## Set up Docker Container in local machine
+## Set up Docker Container on Local Machine
 ### For Windows 10 Professional on MacOS (10.6 or later)
 
 1. For Windows users (Windows 10 Professional) install Docker from [here](https://docs.docker.com/docker-for-windows/install/) and Mac users from [here](https://docs.docker.com/docker-for-mac/install/)
