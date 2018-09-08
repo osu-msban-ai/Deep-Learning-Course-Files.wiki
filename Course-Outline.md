@@ -1,4 +1,3 @@
-# Course Outline
 In this course we will go over the fundamentals of deep neural networks and the popular deep neural network architectures such as Recurrent Neural Network and Convolutional Neural Network.
 ## Part 1 - Deep Neural Network
 In this section, we will define what deep learning is and how it differs from machine learning. We will look at the mathematical basis of each of the building blocks of a deep neural network and how they tie in together. Concepts of forward and backward propagation will be touched upon. We will also learn how DNNs are trained and all the hyper parameters involved in training. There will also be a demo of a DNN implemented in Tensorflow There will be some homework which the students will have to implement. For this the students should have their docker containers installed and their Jupyter Notebooks working.
