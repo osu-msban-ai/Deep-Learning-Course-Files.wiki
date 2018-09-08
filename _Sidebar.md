@@ -11,7 +11,7 @@
 
 2. [How-To's](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/How-To's)
 
-    2.1 [Set up Docker container on local machine](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/How-To's#set-up-docker-container-in-local-machine)
+    2.1 [Set up Docker container on Local Machine](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/How-To's#set-up-docker-container-in-local-machine)
 
     * 2.1.1 [For Windows 10 Professional and MacOS(10.6 or later)](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/How-To's#for-windows-10-professional-on-macos-106-or-later)
 
