@@ -1,19 +1,19 @@
 ### Contents
 ### Docker installation guide for Windows 7,8 and 10(Home) users
 
-1.1 Change BIOS setting
+[1.1 Change BIOS setting](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Docker-Installation#change-bios-setting)
 
-1.2 Download docker toolbox
+[1.2 Download docker toolbox](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Docker-Installation#download-docker-toolbox)
 
-1.3 Create a few folders
+[1.3 Create a few folders](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Docker-Installation#create-a-few-folders)
 
-1.4 Download Dockerfile
+[1.4 Download Dockerfile](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Docker-Installation#download-dockerfile)
 
-1.5 Start docker and build image
+[1.5 Start docker and build image](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Docker-Installation#start-docker-and-build-image)
 
-1.6 Start jupyter notebook
+[1.6 Start jupyter notebook](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Docker-Installation#start-jupyter-notebook)
 
-1.7 View graphs in tensorboard
+[1.7 View graphs in tensorboard](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Docker-Installation#view-graphs-in-tensorboard)
 
 
 ### Change BIOS setting
