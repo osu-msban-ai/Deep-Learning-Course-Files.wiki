@@ -26,6 +26,6 @@
 
 3. [Resources](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Resources)
 
-    3.1 [Libraries and Frameworks used for the course](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Resources#libraries-and-frameworks-used-for-the-course)
+    3.1 [Libraries and Frameworks used for the Course](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Resources#libraries-and-frameworks-used-for-the-course)
 
-    3.2 [Other useful resources](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Resources#other-useful-resources)
+    3.2 [Other Useful Resources](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Resources#other-useful-resources)
