@@ -9,7 +9,7 @@
     [1.4 Part 4 - Project](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Course-Outline#part-4--project-workshop)
 
 
-2. How-To's
+[2. How-To's](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/How-To's)
 
     2.1 Set up Docker container on local machine
 
@@ -23,7 +23,7 @@
         2.2.3 Connecting from a Mac
         2.2.4 Connecting from a Windows Machine
 
-3. Resources
+[3. Resources](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Resources)
 
     3.1 Libraries and Frameworks used for the course
 
