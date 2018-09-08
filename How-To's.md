@@ -36,4 +36,5 @@ Note: (Between steps 5 and 6) If you exit your container bash which is used to l
 1. Go [here](https://docs.docker.com/toolbox/overview/) to install the docker Toolbox. It is an exe file of about 200MB
 
 2. Go to [Docker Installation](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Docker-Installation) for detailed instructions on installation
+
 For more information on Docker go [here](https://docs.docker.com/)
