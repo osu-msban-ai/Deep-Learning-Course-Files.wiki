@@ -1,4 +1,3 @@
-# How To's
 ## Set up Docker Container in local machine
 ### For windows 10 Professional on MacOS (10.6 or later)
 
