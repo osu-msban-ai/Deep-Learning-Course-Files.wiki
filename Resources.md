@@ -1,4 +1,4 @@
-### Libraries and Frameworks used for the course
+### Libraries and Frameworks used for the Course
 [Tensorflow](https://www.tensorflow.org/tutorials/) is the basic deep learning framework used in this course.
 
 [Keras](https://keras.io/) is the interface on top of Tensorflow. This tool will be useful for the project work.
@@ -7,7 +7,7 @@
 
 [Tensorboard](https://www.tensorflow.org/guide/summaries_and_tensorboard) is a useful visualization library within Tensorflow
 
-### Other useful resources
+### Other Useful Resources
 **Papers**
 
 A comprehensive reading list of important recent papers in the field is available [here](http://deeplearning.net/reading-list/)
