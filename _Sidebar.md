@@ -1,15 +1,15 @@
-[1. Course Outline](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Course-Outline)
+1. [Course Outline](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Course-Outline)
     
-[1.1 Part 1 - Deep Neural Network](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Course-Outline#part-1---deep-neural-network)
+    1.1 [Part 1 - Deep Neural Network](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Course-Outline#part-1---deep-neural-network)
 
-[1.2 Part 2 - Convolutional Neural Network](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Course-Outline#part-2---convolutional-neural-network)
+    1.2 [Part 2 - Convolutional Neural Network](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Course-Outline#part-2---convolutional-neural-network)
 
-[1.3 Part 3 - Recurrent Neural Network](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Course-Outline#part-3---recurrent-neural-network)
+    1.3 [Part 3 - Recurrent Neural Network](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Course-Outline#part-3---recurrent-neural-network)
 
-[1.4 Part 4 - Project](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Course-Outline#part-4--project-workshop)
+    1.4 [Part 4 - Project](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Course-Outline#part-4--project-workshop)
 
 
-[2. How-To's](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/How-To's)
+2. [How-To's](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/How-To's)
 
     2.1 Set up Docker container on local machine
 
