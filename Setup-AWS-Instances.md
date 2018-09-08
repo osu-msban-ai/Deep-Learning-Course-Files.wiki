@@ -1,5 +1,6 @@
 Most real-life deep learning models require GPU powered computing resources. We will use Amazon AWS for this.
-Getting a t2 instance running
+
+### Getting a t2 instance running
 
 1. Login (or register) at [Amazon AWS](https://aws.amazon.com/)
 2. Click EC2
