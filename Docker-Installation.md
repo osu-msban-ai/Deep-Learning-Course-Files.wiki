@@ -66,8 +66,9 @@ There are many youtube videos on this. One of them is [here](https://www.youtube
 
     a. docker run -ti --rm -p 8888:8888 -p 6006:6006 -v ~/notebooks:/notebooks --name mynotebooks osu_dl_container:1.0 /bin/bash
 
-    b. The /notebooks# prompt will appear. At the prompt:
-i. jupyter notebook --ip=0.0.0.0
+    b. The /notebooks# prompt will appear. At the prompt type:
+
+        jupyter notebook --ip=0.0.0.0
 
     c. There will be a message ‘Copy/paste this URL into your browser when you connect for the first time, to login with a token: http://0.0.0.0:8888/?token=xxxxxx
 
