@@ -90,7 +90,9 @@ There are many youtube videos on this. One of them is [here](https://www.youtube
 
    c. At the /notebooks# prompt:
 
-        tensorboard --logdir=data/tf_tmp (after a minute or so it will say ‘Starting TensorBoard b'47' at http://0.0.0.0:6006’)
+        tensorboard --logdir=data/tf_tmp 
+
+(after a minute or so it will say ‘Starting TensorBoard b'47' at http://0.0.0.0:6006’)
 
 3. Go to the browser and open a new tab
 4. In the url address type in the ip address of the docker instead of 0.0.0.0 i.e. 192.168.99.xxx:6006
