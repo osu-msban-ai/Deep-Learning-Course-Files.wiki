@@ -101,5 +101,5 @@ There are many youtube videos on this. One of them is [here](https://www.youtube
 7. To stop your notebook, open a new terminal and type "docker stop <paste the copied name>"
 8. You may then proceed to type exit twice to close your docker quickstart terminal.
 
-
+**NOTE: If your terminal gets stuck at any point, click in the window and press "Enter". This will update the window/resume processes.**
 
