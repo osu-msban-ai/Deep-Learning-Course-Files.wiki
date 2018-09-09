@@ -61,6 +61,8 @@ There are many youtube videos on this. One of them is [here](https://www.youtube
 
     c. If your “cd mydocker” command doesn’t work then figure out your present working directory using “pwd” and navigate to the “mydocker” folder accordingly.
 
+**NOTE: If your terminal gets stuck at any point, click in the window and press "Enter". This will update the window/resume processes.**
+
 ### Start jupyter notebook
 1. Continuing at the $ prompt
 
@@ -101,5 +103,5 @@ There are many youtube videos on this. One of them is [here](https://www.youtube
 7. To stop your notebook, open a new terminal and type "docker stop <paste the copied name>"
 8. You may then proceed to type exit twice to close your docker quickstart terminal.
 
-**NOTE: If your terminal gets stuck at any point, click in the window and press "Enter". This will update the window/resume processes.**
+
 
