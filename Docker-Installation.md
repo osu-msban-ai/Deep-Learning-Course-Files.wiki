@@ -23,7 +23,7 @@
 3. Save and exit
 
 ### Download Docker Toolbox
-1. Go to [Docker Toolbox](https://docs.docker.com/toolbox/overview/)
+1. Go to [Docker Toolbox](https://docs.docker.com/toolbox/toolbox_install_windows/)
 2. Download the Windows version
 3. Follow instructions to install docker toolbox in your PC
 4. Choose to have the ‘Docker Quick Start’ option shortcut installed in your desktop. (This is necessary as you will be using it to open a docker specific command terminal. Using normal command terminal will require some additional steps to access the Docker toolbox)
