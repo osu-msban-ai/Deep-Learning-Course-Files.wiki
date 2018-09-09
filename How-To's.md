@@ -32,7 +32,7 @@ In case you run into a missing library error (cannot open shared object file err
 10. To terminate your docker session, open a new terminal and type "docker stop mynotebooks"
 Note: (Between steps 5 and 6) If you exit your container bash which is used to launch jupyter notebook, you can relaunch the container bash by using: docker exec -it <container_name> bash. (Replace <container_name> with the name of your container)
 
-NOTE: If your terminal gets stuck at any point, click in the window and press "Enter". This will update the window/resume processes.
+**NOTE: If your terminal gets stuck at any point, click in the window and press "Enter". This will update the window/resume processes.**
 
 ### For Windows 7, 8, 10 (Home)
 1. Go [here](https://docs.docker.com/toolbox/toolbox_install_windows/) to install the docker Toolbox. It is an exe file of about 200MB
