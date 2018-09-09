@@ -32,7 +32,7 @@ There are many youtube videos on this. One of them is [here](https://www.youtube
 
 ### Create a few folders
 1. Go to my PC, then C: drive.
-2. Go to Program Files > Docker Toolbox,
+2. Go to Program Files -> Docker Toolbox,
 3. Create a folder called ‘mydocker’
 4. Create a folder called ‘notebooks’ and within it 2 folders (a) nbs and (b) data
 
