@@ -33,7 +33,7 @@ In case you run into a missing library error (cannot open shared object file err
 Note: (Between steps 5 and 6) If you exit your container bash which is used to launch jupyter notebook, you can relaunch the container bash by using: docker exec -it <container_name> bash. (Replace <container_name> with the name of your container)
 
 ### For Windows 7, 8, 10 (Home)
-1. Go [here](https://docs.docker.com/toolbox/overview/) to install the docker Toolbox. It is an exe file of about 200MB
+1. Go [here](https://docs.docker.com/toolbox/toolbox_install_windows/) to install the docker Toolbox. It is an exe file of about 200MB
 
 2. Go to [Docker Installation](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Docker-Installation) for detailed instructions on installation
 
