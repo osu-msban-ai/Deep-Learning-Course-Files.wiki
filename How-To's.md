@@ -23,7 +23,7 @@ In case you run into a missing library error (cannot open shared object file err
 
 6. Once the container starts you will get the # prompt. Type "jupyter notebook --ip=0.0.0.0"
 
-7. The jupyter notebook will start within the container and a url will be available at the terminal. Copy this url and paste it in a new tab in your browser. Before hitting ‘Enter’ change the ip address with the ip address of your LAN/WLAN i.e. 192.168.xx.xxx instead of 0.0.0.0 (Use cmd -> ipconfig to get your LAN/WLAN address) Do not change anything else. You will see your jupyter notebook. Download the test_notebook from [here](https://github.com/osu-msban-ai/Deep-Learning-Course-Files) into your /notebooks/nbs folder. Run the notebook cell by cell. If all works, then your installation is successful
+7. The jupyter notebook will start within the container and a url will be available at the terminal. Copy this url and paste it in a new tab in your browser. Before hitting ‘Enter’ change the ip address with the ip address of your LAN/WLAN i.e. 192.168.xx.xxx instead of 0.0.0.0 (Use cmd -> ipconfig to get your LAN/WLAN address) Do not change anything else. You will see your jupyter notebook. Download the test_notebook from [here](https://github.com/osu-msban-ai/Deep-Learning-Course-Files) into your /notebooks/nbs folder. Run the notebook cell by cell. If all the cells work, then your installation is successful
 
 8. To see tensorboard, open a new terminal and type "docker exec -ti mynotebooks /bin/bash". At the # prompt type "tensorboard --logdir=/notebooks/data/tf_tmp
 
