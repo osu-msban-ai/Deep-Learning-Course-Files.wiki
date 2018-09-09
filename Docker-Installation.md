@@ -38,7 +38,7 @@ There are many youtube videos on this. One of them is [here](https://www.youtube
 
 ### Download Dockerfile
 1. Download the Dockerfile from [here](https://github.com/osu-msban-ai/Deep-Learning-Course-Files)
-2. Copy the file to C:/Users/admin/mydocker
+2. Copy the file to C:/Program Files/Docker Toolbox/mydocker
 
 ### Start docker and build image
 1. Double click ‘Docker Quick start’ from the desktop. **Wait until you can see the docker whale in your terminal window.**
@@ -77,7 +77,7 @@ i. jupyter notebook --ip=0.0.0.0
 3. Paste the token in the url address
 4. Before hitting ‘enter’ change the ip address with the ip address of the docker machine i.e. 192.168.99.xxx instead of 0.0.0.0. Do not change anything else
 5. Hit enter and the jupyter notebook should open
-6. Download the test_notebook from here into your /notebooks/nbs folder. Run the notebook cell by cell. If all works, then your installation is successful
+6. Download the test_notebook from here into your mydocker/notebooks/nbs folder. Run the notebook cell by cell. If all works, then your installation is successful
 
 ### View graphs in tensorboard
 1. Go to desktop and double click ‘Docker Quick start’ again. This will open another quick start terminal
