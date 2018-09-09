@@ -15,7 +15,7 @@
 
     * 2.1.1 [For Windows 10 Professional and MacOS(10.6 or later)](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/How-To's#for-windows-10-professional-on-macos-106-or-later)
 
-    * 2.1.2 [For Windows 7,8,10(Home) ](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/How-To's#for-windows-7-8-10-home)
+    * 2.1.2 [For Windows 7,8,10(Home) ](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Docker-Installation)
 
     2.2 [Setup AWS instances](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Setup-AWS-Instances)
 
