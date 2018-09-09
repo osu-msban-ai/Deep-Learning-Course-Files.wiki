@@ -57,7 +57,7 @@ There are many youtube videos on this. One of them is [here](https://www.youtube
 
     a. docker-machine ip (this will give you the ip of the virtualbox in which the docker container is running. It will be 192.168.99.xxx, note down this ip)
 
-    b. Type "cd mydocker" and hit enter, then type "docker build -t osu_dl_container:1.0 . " The dot at the end is important. It will take 5 to 10 minutes to build the docker image and wait till the "image successfully built" message comes in the terminal and the $ prompt returns
+    b. Type "cd mydocker" and hit enter, then type "docker build -t osu_dl_container:1.0 . " The dot at the end is important. It will take 15 to 20 minutes to build the docker image and wait till the "image successfully built" message comes in the terminal and the $ prompt returns
 
     c. If your “cd mydocker” command doesn’t work then figure out your present working directory using “pwd” and navigate to the “mydocker” folder accordingly.
 
