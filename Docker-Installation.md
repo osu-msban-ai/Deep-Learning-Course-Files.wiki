@@ -86,7 +86,7 @@ There are many youtube videos on this. One of them is [here](https://www.youtube
    
    a. docker ps (this will display the containers running. Copy the name of the container - usually the last item in the display)
 
-   b. docker exec -ti <paste the copied name> /bin/bash
+   b. docker exec -ti _paste the copied name_ /bin/bash
 
    c. At the /notebooks# prompt:
 
