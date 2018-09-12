@@ -2,7 +2,7 @@ Most real-life deep learning models require GPU powered computing resources. We 
 
 **MAKE SURE YOU STOP YOUR AWS INSTANCE AFTER YOUR SESSION. IF YOU KEEP YOUR INSTANCE RUNNING YOU WILL CONTINUE TO BE CHARGED FOR IT.**
 
-To stop an instance go to [Amazon AWS](https://aws.amazon.com/) -> EC2 -> Instances (Left hand side EC2 Dashboard ribbon) -> Actions -> State -> STOP.
+To stop an instance go to [Amazon AWS](https://aws.amazon.com/) -> Sign in to Console -> EC2 -> Instances (Left hand side EC2 Dashboard ribbon) -> Actions -> State -> STOP.
 
 At the end of the course you might want to Terminate the instance by following the same steps.
 
