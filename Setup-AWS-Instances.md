@@ -63,3 +63,6 @@ Follow the same steps as above except for step #8 where you choose p2xlarge. You
 16. If your PSCP is crashing. Please visit the below website to transfer your files using command prompt
 https://it.cornell.edu/managed-servers/transfer-files-using-putty#section-2
 Be sure to replace 'path-to-file', 'my-key-pair', and public-dns with the appropriate values. More information can be found in the AWS documentation https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.htm
+17. Type "logout" in the bash window to quit.
+
+**MAKE SURE YOU STOP YOUR AWS INSTANCE AFTER YOUR SESSION. IF YOU KEEP YOUR INSTANCE RUNNING YOU WILL CONTINUE TO BE CHARGED FOR IT.**
