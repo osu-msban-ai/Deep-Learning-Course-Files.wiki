@@ -11,7 +11,7 @@ Most real-life deep learning models require GPU powered computing resources. We 
 7. Select ‘Free’ one with CUDA 8
 8. Select t2large
 9. Hit next till security config
-10. Source = anywhere
+10. Set Source = Anywhere
 11. Review and launch
 12. After status is checked, hit ‘connect'
 13. Name a new key
