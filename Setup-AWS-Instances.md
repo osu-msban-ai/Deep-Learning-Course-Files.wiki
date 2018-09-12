@@ -3,9 +3,9 @@ Most real-life deep learning models require GPU powered computing resources. We 
 ### Getting a t2 instance running
 
 1. Login (or register) at [Amazon AWS](https://aws.amazon.com/)
-2. Click EC2
+2. Click EC2 under the Services tab
 3. Click ‘Launch Instance’
-4. Choose location as Oregon (US-west-2) which has p2 instances
+4. Choose location as Oregon (US-west-2) which has p2 instances (Top right of webpage)
 5. Click AWS marketplace from LHS nav
 6. Search “Deep Learning Ubuntu”
 7. Select ‘Free’ one with CUDA 8
