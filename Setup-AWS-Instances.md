@@ -14,7 +14,7 @@ Most real-life deep learning models require GPU powered computing resources. We 
 10. Set Source = Anywhere
 11. Review and launch
 12. After status is checked, hit ‘connect'
-13. Name a new key
+13. Name a new key by selecting create a new key pair
 
 ### Getting a p2 instance running
 Follow the same steps as above except for step #8 where you choose p2xlarge. You will have to make a request to Amazon to give you access to a p2 instance. This might take a few days. The p2 instances are gpu instances and are more expensive than the t2 instances which are cpu based. You could use the t2 instances for practice. You would like to use the p2 instance for your project
