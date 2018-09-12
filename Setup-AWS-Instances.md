@@ -4,7 +4,7 @@ Most real-life deep learning models require GPU powered computing resources. We 
 
 To stop an instance go to [Amazon AWS](https://aws.amazon.com/) -> Sign in to Console -> EC2 -> Instances (Left hand side EC2 Dashboard ribbon) -> Actions -> State -> STOP.
 
-At the end of the course you might want to Terminate the instance by following the same steps. This is because even though the instance isn't active, AWS charges you for EBS backed storage and your elastic IP address. Normally, the charge is 5 cents per GB per month, but depending on your storage this bill might add up over time. 
+At the end of the course you might want to **Terminate the instance** by following the same steps. This is because even though the instance isn't active, AWS charges you for EBS backed storage and your elastic IP address. Normally, the charge is 5 cents per GB per month, but depending on your storage this bill might add up over time. 
 
 ### Getting a t2 instance running
 
