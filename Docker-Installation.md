@@ -46,7 +46,7 @@ There are many youtube videos on this. One of them is [here](https://www.youtube
 
    a. docker-machine rm default
 
-   b. docker-machine create -d virtualbox --virtualbox-cpu-count=2 --virtualbox-memory=4096 --virtualbox-disk-size=50000 default (your machine should have at least 8GB RAM. In general set the virtualbox-memory flag to half of your machine's RAM. Less than 4GB in virtualbox-memory will make your models very very slow)
+   b. docker-machine create -d virtualbox --virtualbox-cpu-count=2 --virtualbox-memory=4096 --virtualbox-disk-size=50000 default _(Note:your machine should have at least 8GB RAM. In general set the virtualbox-memory flag to half of your machine's RAM. Less than 4GB in virtualbox-memory will make your models very very slow)_
 
    c. docker-machine stop
 
