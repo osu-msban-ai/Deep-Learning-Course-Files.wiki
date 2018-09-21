@@ -14,7 +14,7 @@ At the end of the course you might want to **Terminate the instance** by followi
 4. Choose location as Oregon (US-west-2) which has p2 instances (Top right of webpage)
 5. Click AWS marketplace from LHS nav
 6. Search “Deep Learning Ubuntu”
-7. Select ‘Free’ one with CUDA 8
+7. Select ‘Free tier eligible’ one with CUDA 8
 8. Select t2large
 9. Hit next till security config
 10. Set Source = Anywhere
