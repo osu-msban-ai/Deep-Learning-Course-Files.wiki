@@ -1,9 +1,10 @@
+Make sure you select the right AMI for your p2.xlarge instance.
+
 To search for the AMI, type "Deep Learning AMI (Ubuntu)"
 
 1. Select the non-base version 
-2. Follow the same steps that you would for launching an instance (Refer to T2 instance instructions here)
+2. Follow the same steps that you would for launching an instance (Refer to T2 instance instructions [here](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Setup-AWS-Instances#getting-a-t2-instance-running))
 3. Make sure you create a new key-pair
-
 
 
 After you are launching your p2 instance make sure you do the following:
