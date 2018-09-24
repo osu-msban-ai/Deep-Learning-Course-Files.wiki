@@ -7,7 +7,7 @@ To search for the AMI, type "Deep Learning AMI (Ubuntu)"
 3. Make sure you create a new key-pair
 
 
-After you are launching your p2 instance make sure you do the following:
+After you are launching your p2 instance through putty make sure you do the following:
 1) Create the folders nbs and data in this order /home/ubuntu/nbs/data. DO NOT create the kaggle_dogscats folder. 
 2) To install kaggle-cli that allows you to download the data:
 After establishing putty connection, type "source activate tensorflow_p36" (without quotes)
