@@ -25,7 +25,9 @@
     * 2.2.4 [Connecting from a Windows Machine](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Setup-AWS-Instances#connecting-from-a-windows-machine)
 
 3. [Resources](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Resources)
+    3.1 [Additional Material for CNN Demo](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Additional-Material---For-CNN-Demo)
 
-    3.1 [Libraries and Frameworks used for the Course](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Resources#libraries-and-frameworks-used-for-the-course)
+    3.2 [Libraries and Frameworks used for the Course](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Resources#libraries-and-frameworks-used-for-the-course)
 
-    3.2 [Other Useful Resources](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Resources#other-useful-resources)
+    3.3 [Other Useful Resources](https://github.com/osu-msban-ai/Deep-Learning-Course-Files/wiki/Resources#other-useful-resources)
+
