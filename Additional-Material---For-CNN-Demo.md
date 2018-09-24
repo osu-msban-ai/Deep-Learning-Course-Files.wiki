@@ -1,0 +1,18 @@
+To search for the AMI, type "Deep Learning AMI (Ubuntu)"
+
+1. Select the non-base version 
+2. Follow the same steps that you would for launching an instance (Refer to T2 instance instructions here)
+3. Make sure you create a new key-pair
+
+
+
+After you are launching your p2 instance make sure you do the following:
+1) Create the folders nbs and data in this order /home/ubuntu/nbs/data. DO NOT create the kaggle_dogscats folder. 
+2) To install kaggle-cli that allows you to download the data:
+After establishing putty connection, type "source activate tensorflow_p36" (without quotes)
+Type "sudo pip3 install kaggle-cli"
+Now run the jupyter notebook normally, do not run the data augmentation code in the beginning.
+Useful information:
+Sign up for GitHub student developer pack. This will give you $150 in AWS Credits that you can use towards your AWS costs. (You can do this while you wait for P2 instance access)
+You will also get a bunch of other stuff, including Heroku, a tool that can be used to build a cool website out of your predictive models.
+
