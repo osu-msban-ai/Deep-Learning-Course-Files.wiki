@@ -13,6 +13,9 @@ After you are launching your p2 instance through putty make sure you do the foll
 After establishing putty connection, type "source activate tensorflow_p36" (without quotes)
 Type "sudo pip3 install kaggle-cli"
 
+Note: Type conda info --envs to see the list of environments, you should see tensorflow_p36 listed. p36 stands for python 3.6. Make sure you type "source activate tensorflow_p36" before you run your jupyter notebook or tensorboard commands. tensorflow_p36 should be your choice of Jupyter Notebook kernel as well. 
+
+
 Now run the jupyter notebook normally, do not run the data augmentation code in the beginning.
 
 Useful information:
