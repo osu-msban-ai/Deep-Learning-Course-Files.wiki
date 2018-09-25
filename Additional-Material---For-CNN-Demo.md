@@ -12,8 +12,12 @@ After you are launching your p2 instance through putty make sure you do the foll
 2) To install kaggle-cli that allows you to download the data:
 After establishing putty connection, type "source activate tensorflow_p36" (without quotes)
 Type "sudo pip3 install kaggle-cli"
+
 Now run the jupyter notebook normally, do not run the data augmentation code in the beginning.
+
 Useful information:
+
 Sign up for GitHub student developer pack. This will give you $150 in AWS Credits that you can use towards your AWS costs. (You can do this while you wait for P2 instance access)
+
 You will also get a bunch of other stuff, including Heroku, a tool that can be used to build a cool website out of your predictive models.
 
